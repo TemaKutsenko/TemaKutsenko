@@ -51,7 +51,7 @@
 
 ### 🎯 Текущий фокус (Q1 2027)
 
-* **Network Security:** развёртывание изолированного узла сетевого аудита (`Suricata` + `OpenCanary` + `Nmap`) в связке с [`SyslogServer`](https://github.com/TemaKutsenko/SyslogServer).
+* **Network Security:** Подготовка к развёртыванию изолированного узла сетевого аудита (`Suricata` + `OpenCanary` + `Nmap`) в связке с [`SyslogServer`](https://github.com/TemaKutsenko/SyslogServer).
 * **Go Tooling:** развитие [`network-collector-desktop`](https://github.com/TemaKutsenko/network-collector-desktop) для автоматизации сбора логов и бэкапов сетевого оборудования.
 * **Knowledge Base:** публикация технических заметок и схем в [цифровом саду](https://temakutsenko.github.io/).
 
