@@ -43,9 +43,9 @@
 | Проект | Направление | Ключевая идея и стек | Статус |
 | :--- | :--- | :--- | :--- |
 | **`blue-team-network-audit-lab`** | **Network Security** | Выделенный узел активного и пассивного аудита (Nmap, Suricata на SPAN-трафике, Honeypot OpenCanary) в связке с `SyslogServer`. | 🟡 Старт внедрения: Q3 2027 |
-| **`airgap-enterprise-cloud`** | **Cloud / SaaS + PaaS** | Защищённое гибридное облако в изолированном контуре на 7 500–10 000 пользователей без коммерческих лицензий (Astra Linux SE, Nextcloud, Collabora, PostgreSQL, офлайн OCR/Whisper, ICAP). | 🟡 Пилотирование: Q2 2027 |
+| **`airgap-enterprise-cloud`** | **Cloud / SaaS + PaaS** | Защищённое гибридное облако в изолированном контуре на 7 500–10 000 пользователей без коммерческих лицензий (Astra Linux SE, Nextcloud, Collabora, PostgreSQL, офлайн OCR/Whisper, ICAP). | 🟡 Старт внедрения: Q2 2027 |
 | **`zero-cost-windows-nac-iam`** | **IAM & NAC** | Единая система аутентификации и контроля доступа для парка Windows Pro и Home без лицензий Windows Server (Ubuntu, Samba AD DC, Cockpit, pGina LDAP, Port Security + Static ARP). | 🔵 Проектирование |
-| **`linux-fleet-airgap-migrator`** | **NetOps / Automation** | Отказоустойчивый конвейер миграции парка Linux-станций через узкие каналы связи (Ansible state-машина, шейпинг Nginx `limit_rate`, `fly-dialog`, `rtcwake`). | 🟡 Пилотирование: Q2 2027 |
+| **`linux-fleet-airgap-migrator`** | **NetOps / Automation** | Отказоустойчивый конвейер миграции парка Linux-станций через узкие каналы связи (Ansible state-машина, шейпинг Nginx `limit_rate`, `fly-dialog`, `rtcwake`). | 🟡 Старт внедрения: Q2 2027 |
 
 ---
 
