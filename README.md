@@ -4,8 +4,8 @@
 
 Проектирую отказоустойчивую сетевую инфраструктуру, строю защищённые изолированные контуры (**Air-Gapped Enterprise**), автоматизирую администрирование Linux/Windows-парков и пишу прикладные инструменты для сетевых инженеров на **Go**.
 
-**База знаний и инженерные заметки (Digital Garden):** [temakutsenko.github.io](https://temakutsenko.github.io/)
-**Интерактивная доска прогресса (2027 Roadmap):**[(https://github.com/users/TemaKutsenko/projects/1)]
+[**База знаний и инженерные заметки (Digital Garden):**](https://temakutsenko.github.io/)
+[**Интерактивная доска прогресса (2027 Roadmap):**](https://github.com/users/TemaKutsenko/projects/1)
 
 ---
 
